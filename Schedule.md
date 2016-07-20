@@ -1,5 +1,4 @@
 ```
-260.     2016-07-18 Yanick
 261.     2016-07-25 Neil
 262.     2016-08-01 Gabor - 5th anniversary
 263.     2016-08-08 Gabor
