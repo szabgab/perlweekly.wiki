@@ -1,7 +1,7 @@
 ```
 264.     2016-08-15 Gabor
 265.     2016-08-22 Upasana !Neil
-266.     2016-08-29         !Neil !Upasana
+266.     2016-08-29 Gabor   !Neil !Upasana
 267.     2016-09-05 Neil
 268.     2016-09-12
 269.     2016-09-19 Upasana
