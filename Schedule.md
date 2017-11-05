@@ -1,6 +1,4 @@
 ```
-326.     2017-10-23 Gabor       !Ruth
-327.     2017-10-30 Gabor       !Ruth
 328.     2017-11-06 Neil
 329.     2017-11-13 Upasana       !Ruth
 330.     2017-11-20 Gabor       !Ruth
