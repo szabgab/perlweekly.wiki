@@ -4,16 +4,16 @@
 334.     2017-12-18 Gabor
 335.     2017-12-25 Ruth
 336.     2018-01-01 Gabor
-337.     2018-01-08 !Upasana
+337.     2018-01-08 Gabor      !Upasana
 338.     2018-01-15 Ruth
-339.     2018-01-22 !Ruth
-340.     2018-01-29 !Upasana
-341.     2018-02-05 !Ruth
+339.     2018-01-22 Gabor      !Ruth
+340.     2018-01-29 Gabor      !Upasana
+341.     2018-02-05 Gabor      !Ruth
 342.     2018-02-12 Ruth
-343.     2018-02-19 !Upasana
-344.     2018-02-26 !Upasana
+343.     2018-02-19 Gabor      !Upasana
+344.     2018-02-26 Gabor      !Upasana
 345.     2018-03-05 Ruth
-346.     2018-03-12 !Upasana
+346.     2018-03-12 Gabor      !Upasana
 347.     2018-03-19 Upasana
 348.     2018-03-26 Upasana
 349.     2018-04-02
