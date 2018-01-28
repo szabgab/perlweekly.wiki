@@ -1,5 +1,4 @@
 ```
-339.     2018-01-22 Gabor      !Ruth
 340.     2018-01-29 Gabor      !Upasana
 341.     2018-02-05 Gabor      !Ruth
 342.     2018-02-12 Ruth
