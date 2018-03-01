@@ -1,5 +1,4 @@
 ```
-344.     2018-02-26 Ruth      !Upasana
 345.     2018-03-05 Gabor
 346.     2018-03-12 Gabor      !Upasana
 347.     2018-03-19 Upasana
